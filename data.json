@@ -1,0 +1,12 @@
+{
+  "bookings": [
+    {
+      "name": "",
+      "aadhar": "",
+      "pan": "",
+      "mobile": "",
+      "id": "jcO-8hsxq3s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
